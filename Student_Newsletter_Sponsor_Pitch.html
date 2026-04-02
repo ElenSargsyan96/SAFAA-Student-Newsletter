@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Newsletter — Sponsor Pitch · State Academy of Fine Arts of Armenia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:   #0e0e0e;
+      --coal:  #1c1c1c;
+      --smoke: #3d3d3d;
+      --ash:   #7a7a7a;
+      --fog:   #c8c3bb;
+      --cream: #f2ede6;
+      --paper: #faf8f4;
+      --white: #ffffff;
+      --blue:  #1a2744;
+      --gold:  #b89c6e;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: white; font-size: 14px; }
+      .slide { page-break-after: always; min-height: 0; padding: 60px; }
+      .cover { background: var(--ink) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .slide-dark { background: var(--ink) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .closing { background: var(--blue) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+
+    /* ── NAV ── */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 18px 60px;
+      background: rgba(250,248,244,0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--fog);
+    }
+
+    .nav-id {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ash);
+    }
+
+    .nav-links {
+      display: flex; gap: 32px; list-style: none;
+    }
+
+    .nav-links a {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--ash);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .nav-cta {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
+      background: var(--ink); color: var(--paper);
+      padding: 10px 22px; border: none; cursor: pointer;
+      text-decoration: none; transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--blue); }
+
+    @media (max-width: 768px) {
+      .nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+    }
+
+    /* ── SLIDES ── */
+    .slide {
+      min-height: 100vh;
+      padding: 140px 120px 120px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    @media (max-width: 900px) { .slide { padding: 120px 40px 100px; } }
+
+    .slide-dark  { background: var(--ink); color: var(--white); }
+    .slide-dark p { color: var(--fog); }
+    .slide-dark h2 em { color: var(--ash); }
+    .slide-dark .label { color: var(--gold); }
+    .slide-dark .label::before { background: var(--gold); }
+
+    .slide-cream { background: var(--cream); }
+
+    /* ── COVER ── */
+    .cover {
+      background: var(--ink);
+      color: var(--white);
+      min-height: 100vh;
+      display: grid;
+      grid-template-rows: 1fr auto;
+      padding: 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .cover-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 90% at 75% 15%, rgba(26,39,68,0.65) 0%, transparent 60%),
+        repeating-linear-gradient(
+          -45deg,
+          transparent, transparent 60px,
+          rgba(255,255,255,0.012) 60px, rgba(255,255,255,0.012) 61px
+        );
+    }
+
+    .cover-inner {
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 100px 120px 80px;
+      position: relative; z-index: 1; flex: 1;
+    }
+
+    @media (max-width: 768px) { .cover-inner { padding: 80px 40px 60px; } }
+
+    .cover-eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 44px;
+      animation: fadeUp 0.8s ease both; animation-delay: 0.1s;
+    }
+
+    .cover-title {
+      font-size: clamp(52px, 8.5vw, 108px);
+      font-weight: 300; line-height: 0.96;
+      letter-spacing: -0.03em; color: var(--white); margin-bottom: 0;
+      animation: fadeUp 0.9s ease both; animation-delay: 0.25s;
+    }
+
+    .cover-title em {
+      font-style: italic; color: var(--fog); display: block;
+    }
+
+    .cover-tagline {
+      font-size: clamp(15px, 1.8vw, 20px);
+      font-weight: 300; color: var(--ash);
+      margin-top: 36px; max-width: 500px;
+      line-height: 1.55; font-style: italic;
+      animation: fadeUp 0.8s ease both; animation-delay: 0.45s;
+    }
+
+    .cover-meta-bar {
+      display: flex; gap: 0;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      position: relative; z-index: 1;
+      background: rgba(0,0,0,0.35);
+      animation: fadeUp 0.6s ease both; animation-delay: 0.65s;
+    }
+
+    .cover-meta-item {
+      padding: 28px 40px;
+      border-right: 1px solid rgba(255,255,255,0.07);
+      flex: 1;
+    }
+    .cover-meta-item:last-child { border-right: none; }
+
+    .cover-meta-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--ash); margin-bottom: 6px;
+    }
+
+    .cover-meta-value {
+      font-size: 14px; color: var(--fog); font-style: italic;
+    }
+
+    @media (max-width: 768px) {
+      .cover-meta-bar { flex-direction: column; }
+      .cover-meta-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
+    }
+
+    /* ── LABELS & HEADINGS ── */
+    .label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 28px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .label::before {
+      content: ''; width: 32px; height: 1px;
+      background: var(--gold); flex-shrink: 0;
+    }
+
+    h2 {
+      font-size: clamp(34px, 4.5vw, 62px);
+      font-weight: 300; line-height: 1.1;
+      letter-spacing: -0.02em; margin-bottom: 32px;
+    }
+    h2 em { font-style: italic; color: var(--ash); }
+
+    p { color: var(--smoke); margin-bottom: 18px; max-width: 640px; }
+
+    /* ── SLIDE FOOTER ── */
+    .slide-footer {
+      position: absolute; bottom: 40px; left: 120px; right: 120px;
+      display: flex; justify-content: space-between; align-items: center;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--ash);
+    }
+    .slide-footer-dark { color: rgba(255,255,255,0.2); }
+
+    @media (max-width: 900px) { .slide-footer { left: 40px; right: 40px; } }
+
+    /* ── LAYOUT HELPERS ── */
+    .two-col {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;
+    }
+    .two-col-wide {
+      display: grid; grid-template-columns: 2fr 1fr; gap: 80px; align-items: start;
+    }
+    @media (max-width: 768px) {
+      .two-col, .two-col-wide { grid-template-columns: 1fr; gap: 40px; }
+    }
+
+    /* ── PULLQUOTE / BIG QUOTE ── */
+    .big-quote {
+      font-size: clamp(20px, 2.8vw, 30px);
+      font-style: italic; font-weight: 300; line-height: 1.45;
+      color: var(--ink);
+      border-left: 3px solid var(--gold);
+      padding-left: 32px;
+    }
+    .big-quote cite {
+      display: block;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--ash); margin-top: 20px; font-style: normal;
+    }
+
+    /* ── STAT STRIP ── */
+    .stat-strip {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 2px; margin: 56px 0;
+    }
+    @media (max-width: 768px) { .stat-strip { grid-template-columns: 1fr; } }
+
+    .stat-box {
+      background: rgba(255,255,255,0.055);
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 40px 36px;
+    }
+
+    .stat-num {
+      font-size: clamp(44px, 6vw, 70px);
+      font-weight: 300; line-height: 1;
+      letter-spacing: -0.03em; color: var(--white); margin-bottom: 14px;
+    }
+    .stat-num span { font-style: italic; color: var(--gold); }
+
+    .stat-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--ash); line-height: 1.55;
+    }
+
+    /* ── CONTENT GRID ── */
+    .content-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 2px; margin-top: 48px;
+    }
+    @media (max-width: 768px) { .content-grid { grid-template-columns: 1fr 1fr; } }
+
+    .content-card {
+      background: var(--paper); border: 1px solid var(--fog);
+      padding: 28px 24px; position: relative;
+    }
+
+    .content-card-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; color: var(--gold); letter-spacing: 0.15em; margin-bottom: 12px;
+    }
+
+    .content-card-title {
+      font-size: 17px; font-weight: 500; letter-spacing: -0.01em;
+      margin-bottom: 8px; color: var(--ink);
+    }
+
+    .content-card-desc {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; color: var(--ash); line-height: 1.65;
+    }
+
+    /* ── DESIGN CARDS ── */
+    .design-showcase {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 2px; margin-top: 48px;
+    }
+    @media (max-width: 768px) { .design-showcase { grid-template-columns: 1fr; } }
+
+    .design-card {
+      padding: 36px 32px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .design-card h4 {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; font-weight: 500;
+      letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 16px;
+    }
+
+    .design-card p { font-size: 16px; max-width: none; color: var(--fog); }
+
+    /* ── PALETTE ── */
+    .palette-row {
+      display: flex; gap: 0; margin: 36px 0;
+      height: 56px; overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .swatch { flex: 1; }
+
+    /* ── SPECIMEN ── */
+    .specimen-box {
+      border: 1px solid rgba(255,255,255,0.1);
+      padding: 40px; background: rgba(0,0,0,0.2); margin-top: 32px;
+    }
+    .specimen-headline {
+      font-size: 50px; font-weight: 300; line-height: 1.05;
+      letter-spacing: -0.02em; color: var(--white); margin-bottom: 12px;
+    }
+    .specimen-deck {
+      font-size: 18px; font-style: italic; color: var(--ash); margin-bottom: 24px;
+    }
+    .specimen-body {
+      font-family: 'DM Mono', monospace;
+      font-size: 12px; color: var(--smoke); line-height: 1.8;
+    }
+
+    /* ── PLAN TABLE ── */
+    .plan-table {
+      width: 100%; border-collapse: collapse; margin-top: 40px; font-size: 16px;
+    }
+    .plan-table th {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--ash); text-align: left;
+      padding: 14px 20px; border-bottom: 2px solid var(--fog);
+    }
+    .plan-table td {
+      padding: 16px 20px; border-bottom: 1px solid rgba(0,0,0,0.06);
+      color: var(--smoke); vertical-align: top;
+    }
+    .plan-table tr:first-child td { background: rgba(184,156,110,0.08); }
+    .plan-table tr:last-child td { border-bottom: none; }
+
+    .tag {
+      display: inline-block;
+      font-family: 'DM Mono', monospace;
+      font-size: 9px; letter-spacing: 0.12em; text-transform: uppercase;
+      padding: 4px 10px; border: 1px solid var(--fog); color: var(--ash);
+    }
+    .tag-gold { border-color: var(--gold); color: var(--gold); }
+
+    /* ── COMMUNITY PILLARS ── */
+    .pillar-strip {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 2px; margin-top: 56px;
+    }
+    @media (max-width: 768px) { .pillar-strip { grid-template-columns: 1fr 1fr; } }
+
+    .pillar {
+      padding: 36px 28px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-top: 2px solid var(--gold);
+    }
+
+    .pillar-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 32px; font-weight: 300; color: rgba(255,255,255,0.12);
+      line-height: 1; margin-bottom: 20px; letter-spacing: -0.02em;
+    }
+
+    .pillar-title {
+      font-size: 18px; font-weight: 400; color: var(--white);
+      margin-bottom: 12px; letter-spacing: -0.01em;
+    }
+
+    .pillar-desc {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; color: var(--ash); line-height: 1.7; max-width: none;
+    }
+
+    /* ── BENEFIT LIST ── */
+    .benefit-list {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 2px; margin-top: 48px;
+    }
+    @media (max-width: 700px) { .benefit-list { grid-template-columns: 1fr; } }
+
+    .benefit-card {
+      padding: 40px 36px;
+      border: 1px solid var(--fog);
+      background: var(--paper);
+      position: relative;
+    }
+    .benefit-card::before {
+      content: ''; position: absolute;
+      top: 0; left: 0; right: 0; height: 2px; background: var(--gold);
+    }
+
+    .benefit-icon { font-size: 26px; margin-bottom: 20px; display: block; }
+
+    .benefit-title {
+      font-size: 20px; font-weight: 500;
+      letter-spacing: -0.01em; margin-bottom: 12px; color: var(--ink);
+    }
+
+    .benefit-desc {
+      font-family: 'DM Mono', monospace;
+      font-size: 12px; color: var(--ash); line-height: 1.75; max-width: none;
+    }
+
+    /* ── TIERS ── */
+    .tiers {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 2px; margin-top: 48px;
+    }
+    @media (max-width: 768px) { .tiers { grid-template-columns: 1fr; } }
+
+    .tier {
+      padding: 44px 36px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(255,255,255,0.04);
+    }
+
+    .tier.featured {
+      background: rgba(184,156,110,0.1);
+      border-color: var(--gold);
+    }
+
+    .tier-badge {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 20px;
+    }
+
+    .tier-level {
+      font-size: 30px; font-weight: 300; font-style: italic;
+      color: var(--white); margin-bottom: 6px;
+    }
+
+    .tier-desc {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; color: var(--ash); margin-bottom: 32px;
+    }
+
+    .tier-perks { list-style: none; }
+
+    .tier-perks li {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; color: var(--fog);
+      padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.07);
+      line-height: 1.5; display: flex; gap: 10px; align-items: flex-start;
+    }
+    .tier-perks li::before {
+      content: '✦'; color: var(--gold); flex-shrink: 0;
+      font-size: 8px; margin-top: 2px;
+    }
+    .tier-perks li:last-child { border-bottom: none; }
+
+    /* ── CLOSING ── */
+    .closing {
+      background: var(--blue);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center;
+      padding: 120px 80px;
+      position: relative; overflow: hidden;
+    }
+
+    .closing::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 50%, rgba(184,156,110,0.08) 0%, transparent 70%);
+    }
+
+    .closing-watermark {
+      font-size: clamp(80px, 14vw, 160px);
+      font-style: italic; font-weight: 300;
+      color: rgba(255,255,255,0.04);
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      white-space: nowrap; letter-spacing: -0.04em;
+      pointer-events: none; user-select: none;
+    }
+
+    .closing h2 {
+      font-size: clamp(38px, 6vw, 72px);
+      font-weight: 300; color: var(--white); line-height: 1.1;
+      position: relative; z-index: 1;
+    }
+    .closing h2 em { color: var(--gold); }
+
+    .closing-sub {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: rgba(255,255,255,0.35); margin-top: 28px;
+      position: relative; z-index: 1;
+    }
+
+    .closing-contact {
+      margin-top: 56px; padding: 36px 56px;
+      border: 1px solid rgba(255,255,255,0.13);
+      background: rgba(255,255,255,0.04);
+      position: relative; z-index: 1;
+    }
+    .closing-contact p {
+      font-size: 16px; color: rgba(255,255,255,0.55); max-width: none; margin: 0;
+    }
+    .closing-contact strong { color: var(--gold); font-weight: 400; }
+
+    /* ── ANIMATION ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav no-print">
+  <span class="nav-id">State Academy of Fine Arts of Armenia</span>
+  <ul class="nav-links">
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#community">Community</a></li>
+    <li><a href="#content">Content</a></li>
+    <li><a href="#design">Design</a></li>
+    <li><a href="#sponsor">Sponsorship</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get Involved</a>
+</nav>
+
+
+<!-- ══════════════════════
+     COVER
+══════════════════════ -->
+<div class="cover">
+  <div class="cover-bg"></div>
+  <div class="cover-inner">
+    <div class="cover-eyebrow">State Academy of Fine Arts of Armenia — Sponsor Presentation · April 2026</div>
+    <div class="cover-title">
+      A Student Newsletter
+      <em>worth keeping.</em>
+    </div>
+    <p class="cover-tagline">A student-led publication documenting the creative life of Armenia's foremost fine arts institution — building the memory of a generation, in print and online.</p>
+  </div>
+  <div class="cover-meta-bar">
+    <div class="cover-meta-item">
+      <div class="cover-meta-label">Institution</div>
+      <div class="cover-meta-value">State Academy of Fine Arts, Armenia</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="cover-meta-label">Format</div>
+      <div class="cover-meta-value">Print + Digital</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="cover-meta-label">Character</div>
+      <div class="cover-meta-value">Editorial · Minimalist · B&W Photography</div>
+    </div>
+    <div class="cover-meta-item">
+      <div class="cover-meta-label">Launch</div>
+      <div class="cover-meta-value">Inaugural Issue · 2026</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     01 — VISION
+══════════════════════ -->
+<div class="slide slide-cream" id="vision">
+  <div class="label">01 — The Vision</div>
+
+  <div class="two-col">
+    <div>
+      <h2>More than news.<br><em>A record of the place.</em></h2>
+      <p>This is not a bulletin board. It is a living document of what it means to study fine arts in Armenia right now — the hours in the studio, the arguments about form, the professors who change how you see, the quiet wins and the public rejections.</p>
+      <p>The photography student's eye for black-and-white, journaling-style images is not a stylistic choice — it <strong>is the editorial vision</strong>. Every issue should feel like something worth keeping. Like a record you return to years later and recognise yourself in.</p>
+      <p>This is Armenia's first student-led arts publication of its kind: rigorous, personal, and built entirely from the inside of the institution.</p>
+    </div>
+
+    <div class="big-quote">
+      "We are not documenting events. We are building the memory of a generation of artists."
+      <cite>Editorial Mission Statement</cite>
+    </div>
+  </div>
+
+  <div class="slide-footer">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     02 — THE COMMUNITY
+══════════════════════ -->
+<div class="slide slide-dark" id="community">
+  <div class="label">02 — Part of Something Larger</div>
+
+  <div class="two-col-wide">
+    <div>
+      <h2>A publication rooted in <em>community.</em></h2>
+      <p style="color:var(--fog);">This newsletter is not a solo project. It is a piece of the Academy's broader communal life — a place where students, faculty, and alumni find themselves in the same pages, side by side, across generations.</p>
+      <p style="color:var(--fog);">In a country with a deep tradition of visual culture and craft, there is no student-led editorial voice coming from inside Armenia's premier fine arts institution. This publication fills that gap. It gives the community a mirror — and a record it can hold.</p>
+      <p style="color:var(--fog);">Each issue is a collective act. Written by students, photographed by students, shaped by the daily reality of the Academy. It amplifies what is already happening — and ensures it is not forgotten.</p>
+    </div>
+    <div>
+      <div style="border: 1px solid rgba(255,255,255,0.1); padding: 36px; background: rgba(255,255,255,0.03); margin-top: 8px;">
+        <div style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold); margin-bottom:20px;">Who it reaches</div>
+        <div style="font-family:'DM Mono',monospace; font-size:12px; color:var(--ash); line-height:2;">
+          ✦ &nbsp;Current students — all years, all disciplines<br>
+          ✦ &nbsp;Faculty & visiting artists<br>
+          ✦ &nbsp;Alumni network<br>
+          ✦ &nbsp;Cultural institutions in Yerevan<br>
+          ✦ &nbsp;International art schools & partners<br>
+          ✦ &nbsp;Art professionals & collectors<br>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pillar-strip">
+    <div class="pillar">
+      <div class="pillar-num">01</div>
+      <div class="pillar-title">Student Voice</div>
+      <div class="pillar-desc">Written, photographed, and edited entirely by students. No outside editorial control. Authentic from the first word.</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">02</div>
+      <div class="pillar-title">Living Archive</div>
+      <div class="pillar-desc">Every issue becomes a permanent document of this moment in Armenian art education — a resource future generations can return to.</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">03</div>
+      <div class="pillar-title">Cultural Bridge</div>
+      <div class="pillar-desc">Bilingual reach (Armenian & English) connects the Academy to international art communities without losing its local roots.</div>
+    </div>
+    <div class="pillar">
+      <div class="pillar-num">04</div>
+      <div class="pillar-title">Platform for Ambition</div>
+      <div class="pillar-desc">Prizes, residencies, essays, open calls — the newsletter actively pushes students into the wider world of contemporary art.</div>
+    </div>
+  </div>
+
+  <div class="slide-footer slide-footer-dark">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     03 — OPPORTUNITY
+══════════════════════ -->
+<div class="slide slide-dark">
+  <div class="label">03 — The Opportunity</div>
+  <h2>Why <em>now?</em></h2>
+  <p style="color:var(--fog); max-width:580px;">The State Academy has no student editorial voice. This publication launches at the beginning — when founding matters, when the community is ready, and when a sponsor becomes part of the story itself.</p>
+
+  <div class="stat-strip">
+    <div class="stat-box">
+      <div class="stat-num">500<span>+</span></div>
+      <div class="stat-label">Students & Faculty<br>reached per issue</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">2<span>×</span></div>
+      <div class="stat-label">Formats — Print<br>& Digital distribution</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num">9</div>
+      <div class="stat-label">Editorial sections<br>per issue</div>
+    </div>
+  </div>
+
+  <p style="font-family:'DM Mono',monospace; font-size:11px; color:rgba(255,255,255,0.25); max-width:none; letter-spacing:0.04em;">Secondary readership: alumni, cultural institutions, international art schools, and professional networks. Digital distribution extends reach internationally at no additional cost.</p>
+
+  <div class="slide-footer slide-footer-dark">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     04 — CONTENT
+══════════════════════ -->
+<div class="slide" id="content">
+  <div class="label">04 — Content Structure</div>
+
+  <div class="two-col-wide">
+    <div>
+      <h2>The anatomy <em>of each issue.</em></h2>
+      <p>Not every section appears in every issue. The editor selects what fits — the result is always curated, never cluttered. Each issue aims for 6–8 pieces, with 1–2 longer features and the rest shorter. Depth over volume, every time.</p>
+    </div>
+    <div>
+      <p style="font-family:'DM Mono',monospace; font-size:12px; color:var(--ash); line-height:1.85; max-width:none; margin-top:8px;">
+        The editorial structure is built around a single principle: make each issue something students, professors, and alumni want to keep. A record, not a report.
+      </p>
+    </div>
+  </div>
+
+  <div class="content-grid">
+    <div class="content-card">
+      <div class="content-card-num">01</div>
+      <div class="content-card-title">The Lead Story</div>
+      <div class="content-card-desc">Deep-dive feature on something happening at the Academy. A project, an event, a tension, a change. 600–900 words + photo spread.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">02</div>
+      <div class="content-card-title">Through the Lens</div>
+      <div class="content-card-desc">Photo essay — 8–12 images documenting a single moment or theme. The student photographer's voice leads.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">03</div>
+      <div class="content-card-title">Student Portrait</div>
+      <div class="content-card-desc">Short profile of one student — their practice, what drives them. Honest, not promotional. Portrait photo and pull-out quotes.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">04</div>
+      <div class="content-card-title">The Professor's Room</div>
+      <div class="content-card-desc">Conversation with a faculty member about how they think, what they believe about art, what they wish students understood.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">05</div>
+      <div class="content-card-title">Critical Voice</div>
+      <div class="content-card-desc">Space for a student essay or opinion — on art, the Academy, culture. Encourages writing as a discipline.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">06</div>
+      <div class="content-card-title">Achievements Board</div>
+      <div class="content-card-desc">Prizes, publications, acceptances, exhibitions. Brief, factual, dignified — written as paragraphs, not lists.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">07</div>
+      <div class="content-card-title">From the Studio</div>
+      <div class="content-card-desc">Work in progress — raw sketches, half-finished pieces, experiments. Shows the process, not only the polished outcome.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">08</div>
+      <div class="content-card-title">Notices & Events</div>
+      <div class="content-card-desc">Upcoming deadlines, exhibitions, open calls, workshops. Clean typographic format — no clutter, no decoration.</div>
+    </div>
+    <div class="content-card">
+      <div class="content-card-num">09</div>
+      <div class="content-card-title">The Last Page</div>
+      <div class="content-card-desc">A single image, a found quote, a small reflection. Something to sit with. The emotional close of each issue.</div>
+    </div>
+  </div>
+
+  <div class="slide-footer">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     05 — DESIGN
+══════════════════════ -->
+<div class="slide slide-dark" id="design">
+  <div class="label">05 — Visual Direction</div>
+  <h2>Design that <em>steps back.</em></h2>
+  <p style="color:var(--fog); max-width:580px;">The philosophy is editorial restraint. The photography and the writing carry the issue. The design's job is to make both look their best — then get out of the way. Every page should feel intentional, never accidental.</p>
+
+  <div class="design-showcase">
+    <div class="design-card">
+      <h4>Photography</h4>
+      <p>Black and white only. No filters, no manipulation beyond basic contrast and exposure. The grain is welcome. Images should feel observed, not staged — journalistic in spirit even when artistic in subject.</p>
+    </div>
+    <div class="design-card">
+      <h4>White Space</h4>
+      <p>Generous margins. Pages breathe. Resist the urge to fill. A half-empty page with one strong image is always better than a full page of chaos.</p>
+    </div>
+    <div class="design-card">
+      <h4>Typography</h4>
+      <p>Two typefaces maximum: a classical serif for headlines and body text, and a clean geometric mono for labels, captions, and metadata. Never mixed beyond two.</p>
+    </div>
+    <div class="design-card">
+      <h4>Colour</h4>
+      <p>Black, white, and one optional accent — a very deep ink blue or warm paper cream. Used sparingly: section numbers, a single rule, a drop cap. Otherwise purely achromatic.</p>
+    </div>
+  </div>
+
+  <div style="margin-top: 52px;">
+    <div style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--ash); margin-bottom:12px;">Colour Palette</div>
+    <div class="palette-row">
+      <div class="swatch" style="background:#0e0e0e;"></div>
+      <div class="swatch" style="background:#3d3d3d;"></div>
+      <div class="swatch" style="background:#7a7a7a;"></div>
+      <div class="swatch" style="background:#c8c3bb;"></div>
+      <div class="swatch" style="background:#f2ede6;"></div>
+      <div class="swatch" style="background:#1a2744;"></div>
+      <div class="swatch" style="background:#b89c6e;"></div>
+    </div>
+    <div style="font-family:'DM Mono',monospace; font-size:10px; color:rgba(255,255,255,0.18); letter-spacing:0.06em;">Ink Black · Coal · Smoke · Fog · Paper Cream · Ink Blue · Gold Accent ✦</div>
+  </div>
+
+  <div style="margin-top: 48px;">
+    <div style="font-family:'DM Mono',monospace; font-size:10px; letter-spacing:0.18em; text-transform:uppercase; color:var(--ash); margin-bottom:16px;">Typography Specimen</div>
+    <div class="specimen-box">
+      <div class="specimen-headline">The Light in<br>Studio Four</div>
+      <div class="specimen-deck">A semester in the life of a second-year painter.</div>
+      <div class="specimen-body">She arrives before anyone else. The studio smells of linseed oil and cold mornings. By the time the others come in, she has already decided what the painting needs — and what she is afraid to do to it.</div>
+    </div>
+  </div>
+
+  <div class="slide-footer slide-footer-dark">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     06 — PUBLICATION PLAN
+══════════════════════ -->
+<div class="slide slide-cream">
+  <div class="label">06 — Publication Plan</div>
+
+  <div class="two-col">
+    <div>
+      <h2>Cadence &<br><em>format.</em></h2>
+      <p>The launch strategy is deliberate: one exceptional issue per semester, building the editorial team and readership before scaling. Quality establishes reputation. Reputation earns trust. Trust justifies investment.</p>
+    </div>
+    <div style="margin-top: 8px;">
+      <p style="font-family:'DM Mono',monospace; font-size:12px; color:var(--ash); line-height:1.85; max-width:none;">
+        <strong style="color:var(--ink);">Print run</strong> — 200 copies per issue at launch. Distributed at the Academy, partner cultural institutions, and select galleries across Yerevan.<br><br>
+        <strong style="color:var(--ink);">Digital edition</strong> — Full PDF distributed via the Academy's platforms and email. Reach extends internationally at no additional cost.
+      </p>
+    </div>
+  </div>
+
+  <table class="plan-table">
+    <thead>
+      <tr>
+        <th>Phase</th>
+        <th>Frequency</th>
+        <th>Pages (Print)</th>
+        <th>Effort Level</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Launch</strong> <span class="tag tag-gold">Recommended</span></td>
+        <td>Once per semester</td>
+        <td>16–20 pp</td>
+        <td><span class="tag">Manageable</span></td>
+        <td>Allows depth, allows polish. The right way to launch without burning the team out.</td>
+      </tr>
+      <tr>
+        <td>Growth</td>
+        <td>Every ~3 months</td>
+        <td>12–16 pp</td>
+        <td><span class="tag">Moderate</span></td>
+        <td>Good once the editorial team grows to 4+ contributors. More timely, shorter pieces.</td>
+      </tr>
+      <tr>
+        <td>Established</td>
+        <td>Monthly digest</td>
+        <td>8 pp / digital only</td>
+        <td><span class="tag">Demanding</span></td>
+        <td>Only works with a committed core team. Consider for digital-only first.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="slide-footer">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     07 — WHY SPONSOR
+══════════════════════ -->
+<div class="slide" id="sponsor">
+  <div class="label">07 — Why Sponsor This</div>
+  <h2>Support the next <em>generation.</em></h2>
+  <p style="max-width:600px;">Sponsoring this publication means more than a logo placement. It means being part of the cultural infrastructure of Armenian fine arts — at the moment of its founding. Your name becomes part of the memory being built.</p>
+
+  <div class="benefit-list">
+    <div class="benefit-card">
+      <span class="benefit-icon">✦</span>
+      <div class="benefit-title">Cultural Alignment</div>
+      <p class="benefit-desc">Associate your organisation with serious, student-led cultural production at Armenia's leading fine arts institution. This publication is built to last — not a campaign, but an archive.</p>
+    </div>
+    <div class="benefit-card">
+      <span class="benefit-icon">◎</span>
+      <div class="benefit-title">Direct Community Reach</div>
+      <p class="benefit-desc">Access to students, faculty, alumni, and cultural professionals — a highly engaged audience of artists and creatives at the formative stage of their careers and lives.</p>
+    </div>
+    <div class="benefit-card">
+      <span class="benefit-icon">▲</span>
+      <div class="benefit-title">Print & Digital Presence</div>
+      <p class="benefit-desc">Acknowledged in every issue — in print across Yerevan's cultural venues and digitally to an audience that extends internationally. Enduring, not ephemeral.</p>
+    </div>
+    <div class="benefit-card">
+      <span class="benefit-icon">◈</span>
+      <div class="benefit-title">Founding Partner Status</div>
+      <p class="benefit-desc">Founding sponsors are named permanently in the inaugural issue and credited as part of this publication's origin. A permanent record, not a seasonal placement.</p>
+    </div>
+  </div>
+
+  <div class="slide-footer">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     08 — TIERS
+══════════════════════ -->
+<div class="slide slide-dark">
+  <div class="label">08 — Partnership Tiers</div>
+  <h2>Ways to <em>participate.</em></h2>
+  <p style="color:var(--fog); max-width:560px;">All terms are open to discussion. We are looking for partners who believe in what this publication stands for — not only funders, but advocates for the community it serves.</p>
+
+  <div class="tiers">
+    <div class="tier">
+      <div class="tier-badge">Supporting Partner</div>
+      <div class="tier-level">Friend</div>
+      <div class="tier-desc">Entry Level Participation</div>
+      <ul class="tier-perks">
+        <li>Name listed in sponsorship acknowledgements</li>
+        <li>Mention in digital edition</li>
+        <li>2 complimentary print copies per issue</li>
+        <li>Recognition on the Academy's platforms</li>
+      </ul>
+    </div>
+    <div class="tier featured">
+      <div class="tier-badge">✦ Recommended</div>
+      <div class="tier-level">Principal</div>
+      <div class="tier-desc">Primary Sponsor</div>
+      <ul class="tier-perks">
+        <li>Logo on inside front cover of every issue</li>
+        <li>Dedicated sponsor note by the editorial team</li>
+        <li>10 complimentary print copies per issue</li>
+        <li>Featured in the digital edition header</li>
+        <li>Named as founding partner in inaugural issue</li>
+        <li>Invitation to each launch event</li>
+      </ul>
+    </div>
+    <div class="tier">
+      <div class="tier-badge">Founding Patron</div>
+      <div class="tier-level">Patron</div>
+      <div class="tier-desc">Full Partnership</div>
+      <ul class="tier-perks">
+        <li>All Principal-level benefits</li>
+        <li>Co-branded special edition or insert (once per year)</li>
+        <li>Named award in the Achievements section</li>
+        <li>25 complimentary print copies per issue</li>
+        <li>Permanent recognition in the publication's masthead</li>
+        <li>Priority access to student exhibition events</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="slide-footer slide-footer-dark">
+    <span>State Academy of Fine Arts of Armenia</span>
+    <span>Student Newsletter · Sponsor Pitch 2026</span>
+  </div>
+</div>
+
+
+<!-- ══════════════════════
+     CLOSING
+══════════════════════ -->
+<div class="closing" id="contact">
+  <div class="closing-watermark">Memory</div>
+
+  <h2>Let's build<br><em>something lasting.</em></h2>
+  <p class="closing-sub">State Academy of Fine Arts of Armenia · Yerevan · 2026</p>
+
+  <div class="closing-contact">
+    <p>To discuss partnership or ask questions, please reach out to<br>
+    <strong>the editorial team</strong> via the Academy's administration office.</p>
+  </div>
+
+  <p style="font-family:'DM Mono',monospace; font-size:10px; color:rgba(255,255,255,0.18); margin-top:48px; max-width:none; text-align:center; letter-spacing:0.12em; text-transform:uppercase;">
+    Student Newsletter · State Academy of Fine Arts of Armenia · Sponsor Pitch · April 2026
+  </p>
+</div>
+
+</body>
+</html>
